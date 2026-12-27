@@ -2,7 +2,7 @@
   "schema": "arm-mirror-manifest.v1",
   "source": {
     "repository": "jjongguet/agent-reliability-monitor",
-    "commit": "b800d4235f117860e2f645a41782e41ec991d093"
+    "commit": "2bb514c68e8185b28c1e9a224f5373e946f5b937"
   },
   "package": {
     "name": "arm-collector",
